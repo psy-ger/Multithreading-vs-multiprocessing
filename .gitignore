@@ -1,0 +1,9 @@
+/.venv
+/downloads
+/generate_sample_images.py
+/generate_search_files_for_task5.py
+/out_process
+/out_thread
+/sample_images
+/search_files
+/__pycache__
